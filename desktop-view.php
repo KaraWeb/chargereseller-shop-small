@@ -10,7 +10,7 @@
 		<link rel="stylesheet" type="text/css" href="css/ion.rangeSlider.css" />
 		<link rel="stylesheet" type="text/css" href="css/ion.rangeSlider.skinNice.css" />
 		<link rel="stylesheet" type="text/css" href="css/help.css" />
-		<link rel="stylesheet" type="text/css" href="css/style.css?v=1.1" />
+		<link rel="stylesheet" type="text/css" href="css/style.css?v=1.2" />
 		<link rel="stylesheet" type="text/css" href="css/sweetalert2.css?v=1.0" />
 		<title><?php echo $config['title']; ?></title>
 		
@@ -30,8 +30,6 @@
 				<li class="navbar"></li>
 				<li class="nav services InternetPackage" alt="nav2" data-type="InternetPackage" data-tooltip="بسته اینترنت"></li>
 				<li class="navbar"></li>
-				<li class="nav services WiMax" alt="nav3" data-type="WiMax" data-tooltip="شارژ وایمکس"></li>
-				<li class="navbar" > </li>
 				<li class="nav services Bill" alt="nav4" data-type="Bill" data-tooltip="پرداخت قبض"></li>
 				<li class="navbar" > </li>
 				<li class="nav services GiftCard" alt="nav5" data-type="GiftCard" data-tooltip="گیفت کارت"></li>
@@ -77,7 +75,7 @@
 							</div>
 							<div class="Magiccharge">
 								<input type="checkbox" value="1" id="magiccharge" name="data[Magic]">
-								<label for="magiccharge">شارژ شگفت انگیز </label> 
+								<label for="magiccharge">شارژ شورانگیز </label> 
 							</div>
 							<div class="NonCreditMTN">
 								<input type="checkbox" value="1" id="NonCreditMTN" name="data[NonCreditMTN]">
@@ -318,7 +316,7 @@
 	<script type="text/javascript" src="js/jquery.qtip.min.js"></script>
 	<script type="text/javascript" src="js/ion.rangeSlider.min.js"></script>
 	<script type="text/javascript" src="js/sweetalert2.js"></script>
-    <script type='text/javascript' src='js/charge.js?v=1.2'></script>
+    <script type='text/javascript' src='js/charge.js?v=1.3'></script>
     <script type="text/javascript" src="js/jquery.cookie.js"></script>
 	<script type="text/javascript" src="https://cdn.zarinpal.com/zarinak/v1/checkout.js"></script>
 	<script type="text/javascript">

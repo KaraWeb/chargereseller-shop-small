@@ -1,5 +1,5 @@
-var menus = ["شارژ مستقیم", "کارت شارژ", "شارژ وایمکس ایرانسل", "پرداخت قبض", "گیفت کارت", "طرح ترافیک", "آنتی ویروس"];
-var types = ["TopUp", "PIN", "WiMax", "Bill", "GiftCard", "TrafficCard", "Antivirus"];
+var menus = ["شارژ مستقیم", "کارت شارژ", "پرداخت قبض", "گیفت کارت", "طرح ترافیک", "آنتی ویروس"];
+var types = ["TopUp", "PIN", "Bill", "GiftCard", "TrafficCard", "Antivirus"];
 (function(e) {
     if (typeof define === "function" && define.amd) {
         define(jQuery || ["jquery"], e)
